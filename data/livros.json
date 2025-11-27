@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "89c55486-70ba-41fc-a8c3-0a3751b68b15",
+    "_titulo": "Ainda estou aqui",
+    "_autor": "Marcelo Rubens Paiva",
+    "_isbn": "484841854",
+    "_ano": 2015,
+    "_disponivel": true
+  },
+  {
+    "_id": "1b6e4916-7cc0-4af3-a1f9-c1bfab39ae22",
+    "_titulo": "Nunca Minta",
+    "_autor": "Freida mcFadden",
+    "_isbn": "978-8501923288",
+    "_ano": 2025,
+    "_disponivel": true
+  },
+  {
+    "_id": "b3f7dec3-5990-4afa-9c91-71adcfa96a23",
+    "_titulo": "Muito Mais Que 5inco Minutos",
+    "_autor": "Kefera Buchmann",
+    "_isbn": "88798797",
+    "_ano": 2015,
+    "_disponivel": true
+  }
+]

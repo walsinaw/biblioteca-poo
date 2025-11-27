@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "f4df96cf-ffde-4394-bcbb-aa17eb84d0cb",
+    "_livroId": "1b6e4916-7cc0-4af3-a1f9-c1bfab39ae22",
+    "_membroId": "47dd7236-0c69-4f9a-9ca2-930494e72f40",
+    "_dataEmprestimo": "2025-11-26T00:22:07.785Z",
+    "_dataDevolucaoPrevista": "2025-11-29T00:22:07.785Z",
+    "_dataDevolucaoReal": "2025-11-26T00:46:18.391Z"
+  },
+  {
+    "_id": "92e778fd-26bf-4326-a818-7df1d1985f25",
+    "_livroId": "1b6e4916-7cc0-4af3-a1f9-c1bfab39ae22",
+    "_membroId": "32650c49-3180-47d7-bca3-52675cf13de5",
+    "_dataEmprestimo": "2025-11-26T13:40:46.266Z",
+    "_dataDevolucaoPrevista": "2025-12-03T13:40:46.266Z",
+    "_dataDevolucaoReal": "2025-11-26T13:41:01.541Z"
+  },
+  {
+    "_id": "bc7e2311-b431-4e49-985f-590cb5d9d494",
+    "_livroId": "1b6e4916-7cc0-4af3-a1f9-c1bfab39ae22",
+    "_membroId": "1d068d43-31ee-4181-a30a-01c5fab3c4cd",
+    "_dataEmprestimo": "2025-11-26T14:24:13.914Z",
+    "_dataDevolucaoPrevista": "2025-12-02T14:24:13.914Z",
+    "_dataDevolucaoReal": "2025-11-26T14:24:49.253Z"
+  },
+  {
+    "_id": "c69a1163-597b-40dd-ac2c-38fbb50a8185",
+    "_livroId": "1b6e4916-7cc0-4af3-a1f9-c1bfab39ae22",
+    "_membroId": "cda52e60-5051-4d01-b92c-a74641956c14",
+    "_dataEmprestimo": "2025-11-26T14:35:34.512Z",
+    "_dataDevolucaoPrevista": "2025-12-01T14:35:34.512Z",
+    "_dataDevolucaoReal": "2025-11-26T14:36:08.341Z"
+  },
+  {
+    "_id": "e2249c5e-1be4-4bab-97bc-830b03dd590d",
+    "_livroId": "1b6e4916-7cc0-4af3-a1f9-c1bfab39ae22",
+    "_membroId": "0547fb25-80e4-4312-a45d-f4a706e33636",
+    "_dataEmprestimo": "2025-11-26T14:44:13.536Z",
+    "_dataDevolucaoPrevista": "2025-12-05T14:44:13.536Z",
+    "_dataDevolucaoReal": "2025-11-26T14:44:43.381Z"
+  }
+]

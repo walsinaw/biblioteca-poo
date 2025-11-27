@@ -1,0 +1,23 @@
+[
+  {
+    "_id": "47dd7236-0c69-4f9a-9ca2-930494e72f40",
+    "_nome": "Manoela Neves",
+    "_endereco": "General Telles",
+    "_telefone": "53 984688768",
+    "_matricula": "1233"
+  },
+  {
+    "_id": "32650c49-3180-47d7-bca3-52675cf13de5",
+    "_nome": "Victor Bonow",
+    "_endereco": "General Telles",
+    "_telefone": "53 984780568",
+    "_matricula": "12345"
+  },
+  {
+    "_id": "0547fb25-80e4-4312-a45d-f4a706e33636",
+    "_nome": "Rafaela",
+    "_endereco": "Paul Harris",
+    "_telefone": "53981526416",
+    "_matricula": "3025"
+  }
+]
